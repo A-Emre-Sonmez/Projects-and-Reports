@@ -4,7 +4,10 @@ Hi! I'm **A. Emre Sönmez**, an Electrical and Electronics Engineering graduate 
 
 Throughout my undergraduate studies, I built hands-on projects in embedded systems, RF communications, power electronics, and digital design, complemented by industrial field experience in electrical and instrumentation maintenance across power generation and petrochemical facilities. This repository hosts the technical reports and concise summaries of my core engineering projects.
 
-📫 **Contact:** [LinkedIn](https://linkedin.com/in/adilemresonmez) • [Email](mailto:a.emresonmez@gmail.com , mailto:adil.sonmez@bilgiedu.net) • Location: Adana, Turkey
+## 📬 Contact & Links
+* **LinkedIn:** [linkedin.com/in/adilemresonmez](https://linkedin.com/in/adilemresonmez)
+* **Email:** [a.emresonmez@gmail.com](mailto:a.emresonmez@gmail.com)
+* **Location:** Adana, Turkey
 
 ---
 
